@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daffachruzi Al Multazam | Manufacturing Design Portfolio</title>
+    <style>
+        /* --- Global Styles --- */
+        :root {
+            --primary-color: #2c3e50; /* Biru Tua */
+            --secondary-color: #3498db; /* Biru Cerah */
+            --background-color: #ecf0f1; /* Abu-abu Sangat Terang */
+            --text-color: #34495e; /* Abu-abu Tua */
+            --card-bg: #ffffff; /* Putih */
+            --heading-font: 'Arial', sans-serif;
+            --body-font: 'Helvetica', sans-serif;
+        }
+
+        body {
+            font-family: var(--body-font);
+            margin: 0;
+            padding: 0;
+            background-color: var(--background-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        .container {
+            width: 80%;
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 20px 0;
+        }
+
+        h1, h2, h3 {
+            font-family: var(--heading-font);
+            color: var(--primary-color);
+            margin-top: 0;
+        }
+
+        section {
+            padding: 60px 0;
+            border-bottom: 1px solid #bdc3c7;
+        }
+
+        section:last-of-type {
+            border-bottom: none;
+        }
+
+        /* --- Header & Navigation --- */
+        .header {
+            background-color: var(--card-bg);
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .nav-logo {
+            font-weight: bold;
+            font-size: 1.5em;
+            color: var(--primary-color);
+            text-decoration: none;
+        }
+
+        .nav-links {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+        }
+
+        .nav-links li {
+            margin-left: 25px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--primary-color);
+            font-weight: bold;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            color: var(--secondary-color);
+        }
+
+        /* --- Hero Section --- */
+        .hero {
+            background-color: var(--primary-color);
+            color: white;
+            text-align: center;
+            padding: 100px 0;
+        }
+
+        .hero h1 {
+            color: white;
+            font-size: 3em;
+            margin-bottom: 10px;
+        }
+        
+        .hero-subtitle {
+            font-size: 1.3em;
+            color: var(--secondary-color);
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            max-width: 600px;
+            margin: 0 auto 30px auto;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background-color: var(--secondary-color);
+            color: white;
+            padding: 12px 25px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background-color 0.3s ease;
+        }
+
+        .cta-button:hover {
+            background-color: #2980b9;
+        }
+
+        /* --- About Section --- */
+        #about {
+            background-color: var(--card-bg);
+        }
+
+        /* --- Experience Section --- */
+        .job {
+            margin-bottom: 30px;
+        }
+        .job h3 {
+            margin-bottom: 5px;
+        }
+        .job-title {
+            font-weight: bold;
+            color: var(--secondary-color);
+        }
+        .job-date {
+            font-style: italic;
+            color: #7f8c8d;
+        }
+
+        /* --- Skills Section --- */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .skill-category {
+            background: var(--card-bg);
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+        .skill-category h3 {
+            border-bottom: 2px solid var(--secondary-color);
+            padding-bottom: 10px;
+            margin-bottom: 15px;
+        }
+        .skill-category ul {
+            list-style: none;
+            padding: 0;
+        }
+        .skill-category li {
+            padding: 5px 0;
+        }
+
+        /* --- Projects Section --- */
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        .project-card {
+            background: var(--card-bg);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+        .project-card:hover {
+            transform: translateY(-5px);
+        }
+        .project-image {
+            width: 100%;
+            height: 200px;
+            background-color: #bdc3c7;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #7f8c8d;
+        }
+        .project-content {
+            padding: 20px;
+        }
+        .project-content h3 {
+            margin-top: 0;
+        }
+
+        /* --- Contact Section --- */
+        #contact {
+            background-color: var(--primary-color);
+            color: white;
+            text-align: center;
+        }
+        #contact h2, #contact p {
+            color: white;
+        }
+        .contact-links a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-size: 1.1em;
+            transition: color 0.3s ease;
+        }
+        .contact-links a:hover {
+            color: var(--secondary-color);
+        }
+        .cv-download {
+            margin-top: 30px;
+        }
+        
+        /* --- Footer --- */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #233140;
+            color: #bdc3c7;
+        }
+
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <div class="container navbar">
+            <a href="#" class="nav-logo">DAFFACHRUZI A.M.</a>
+            <ul class="nav-links">
+                <li><a href="#about">Tentang Saya</a></li>
+                <li><a href="#skills">Keahlian</a></li>
+                <li><a href="#projects">Proyek</a></li>
+                <li><a href="#contact">Kontak</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <h1>DAFFACHRUZI AL MULTAZAM</h1>
+            <p class="hero-subtitle">Manufacturing Design Engineer | Tooling & Process Design Specialist</p>
+            <p>Lulusan Teknik Perancangan Manufaktur dari Politeknik Manufaktur Bandung dengan minat mendalam pada perancangan perkakas, proses permesinan, dan sistem manufaktur.</p>
+            <a href="#projects" class="cta-button">Lihat Proyek Saya</a>
+        </section>
+
+        <section id="about">
+            <div class="container">
+                <h2>Tentang Saya & Pengalaman</h2>
+                <p>
+                    Saya adalah seorang desainer manufaktur yang bersemangat dalam memecahkan masalah melalui perancangan yang cerdas. Latar belakang saya di Politeknik Manufaktur Bandung telah membekali saya dengan pemahaman kuat tentang tool design, CAD, dan proses pemesinan. Saya dikenal sebagai individu yang pekerja keras, cepat belajar, dan sangat antusias untuk berkolaborasi dalam tim untuk mencapai hasil terbaik.
+                </p>
+                <div class="job">
+                    <h3>PT Dharma Precision Tools</h3>
+                    <p><span class="job-title">Drafter dan Entri Data (Intern)</span> | <span class="job-date">Juli 2024 - Desember 2024</span></p>
+                    <ul>
+                        <li>Melakukan detailing dari 3D modelling ke 2D drawing.</li>
+                        <li>Melakukan re-modelling dari 2D drawing ke 3D modelling.</li>
+                        <li>Mengumpulkan data semua item dari berbagai departemen dan memasukkannya ke dalam sistem database.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        
+        <section id="skills">
+            <div class="container">
+                <h2>Keahlian Utama</h2>
+                <div class="skills-grid">
+                    <div class="skill-category">
+                        <h3>Software</h3>
+                        <ul>
+                            <li>SolidWorks</li>
+                            <li>AutoCAD / ZWCAD</li>
+                            <li>Microsoft Word</li>
+                            <li>Microsoft Excel</li>
+                        </ul>
+                    </div>
+                    <div class="skill-category">
+                        <h3>Keahlian Teknis</h3>
+                        <ul>
+                            <li>Design Engineering (Modelling & Drawing)</li>
+                            <li>Tool Design (Presstool, Mold, Jig & Fixture)</li>
+                            <li>Proses Permesinan</li>
+                            <li>Safety Design</li>
+                        </ul>
+                    </div>
+                    <div class="skill-category">
+                        <h3>Sertifikasi</h3>
+                        <ul>
+                            <li>Junior Engineer Design Cetakan Injeksi Plastik</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects">
+            <div class="container">
+                <h2>Portofolio Proyek</h2>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <div class="project-image">Tempat untuk gambar 3D Model</div>
+                        <div class="project-content">
+                            <h3>Desain Ulang Dies Caulking</h3>
+                            <p>Merancang ulang perkakas untuk menyederhanakan proses produksi dari empat langkah menjadi satu langkah tunggal, meningkatkan efisiensi secara signifikan.</p>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-image">Tempat untuk gambar 3D Assembly</div>
+                        <div class="project-content">
+                            <h3>Desain Group Piercing & Bending Dies</h3>
+                            <p>Merancang satu set dies yang mampu melakukan proses piercing (melubangi) dan bending (menekuk) secara bersamaan pada komponen lembaran logam.</p>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-image">Proyek Tambahan</div>
+                        <div class="project-content">
+                            <h3>Project Made Lainnya</h3>
+                            <p>Deskripsi singkat tentang proyek relevan lainnya dari perkuliahan atau pengalaman pribadi.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <div class="container">
+                <h2>Mari Terhubung</h2>
+                <p>Saya terbuka untuk diskusi mengenai peluang kerja atau proyek kolaborasi.</p>
+                <div class="contact-links">
+                    <p><strong>Email:</strong> <a href="mailto:dmultazam99@gmail.com">dmultazam99@gmail.com</a></p>
+                    <p><strong>LinkedIn:</strong> <a href="https://linkedin.com/in/almultazam/" target="_blank">linkedin.com/in/almultazam/</a></p>
+                </div>
+                <div class="cv-download">
+                    <a href="#" class="cta-button">Unduh CV Saya (PDF)</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Daffachruzi Al Multazam. Dibuat dengan semangat.</p>
+    </footer>
+
+</body>
+</html>
